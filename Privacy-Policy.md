@@ -1,4 +1,3 @@
-# Privacy Policy
 Solarized (Dark) Facebook extension does not collect any data of any kind.
 
  * Solarized (Dark) Facebook extension has no home server.
